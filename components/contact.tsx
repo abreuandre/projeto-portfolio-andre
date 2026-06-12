@@ -44,13 +44,13 @@ export function Contact() {
     {
       icon: <LinkedinIcon className="size-5" />,
       label: 'LinkedIn',
-      value: '/in/seu-perfil',
+      value: '/in/andre-abreu-software-developer',
       href: socials.linkedin,
     },
     {
       icon: <GithubIcon className="size-5" />,
       label: 'GitHub',
-      value: '/seu-usuario',
+      value: '/abreuandre',
       href: socials.github,
     },
   ]

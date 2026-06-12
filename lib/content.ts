@@ -228,7 +228,7 @@ export const skillGroups = {
 }
 
 export const socials = {
-  email: 'seuemail@exemplo.com',
-  linkedin: 'https://linkedin.com/in/seu-perfil',
-  github: 'https://github.com/seu-usuario',
+  email: 'andreluismachadoabreu@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/andre-abreu-software-developer/',
+  github: 'https://github.com/abreuandre',
 }
